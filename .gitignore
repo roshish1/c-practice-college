@@ -1,8 +1,11 @@
-# Compiled executables
+# Build directories
 build/
 
-# Object files
+# Compiled files
 *.o
 
-# macOS system files
+# IDE configurations
+.idea/
+
+# macOS files
 .DS_Store

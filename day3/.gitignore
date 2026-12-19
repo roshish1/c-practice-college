@@ -1,0 +1,8 @@
+# Compiled executables
+build/
+
+# Object files
+*.o
+
+# macOS system files
+.DS_Store
