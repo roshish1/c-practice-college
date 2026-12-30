@@ -18,6 +18,8 @@ int main(){
         printf("The character is special :)\n");
     }
 
+printf("Additional Info: ");
+
 if (isalnum(ch))
     puts("Alphanumeric");
 
