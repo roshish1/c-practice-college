@@ -4,12 +4,12 @@ int main(){
 
     char name[20];
 
-    //printf("Enter the name: ");
-    //scanf("%s",name);
+    printf("Enter the name: ");
+    scanf("%19s", name);
+    while(getchar()!='\n');     // clear buffer
+    printf("%s\n", name);
+    printf("Enter the name again: ");
     fgets(name, 20, stdin);
-    //printf("%s",name);
-    //printf("%s", name);
-    puts(name);
     puts(name);
 
     return 0;
